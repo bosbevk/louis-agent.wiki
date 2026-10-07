@@ -1,0 +1,1 @@
+The repository's [`docs/`](https://github.com/bosbevk/louis-agent/tree/main/docs) folder is the source of truth; this wiki summarises it. · [MIT licence](https://github.com/bosbevk/louis-agent/blob/main/LICENSE)
